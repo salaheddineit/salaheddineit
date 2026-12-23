@@ -9,8 +9,8 @@ I'm interested in IT infrastructure, system administration, network services, an
 ### Technical Skills
 
 - **Systems:** Windows, Linux
-- **Networking:** TCP/IP, Routing, Switching, VLANs, Inter-VLAN Routing
-- **Administration:** Active Directory, Group Policy, DNS, DHCP, PowerShell, Bash
+- **Networking:** TCP/IP, Routing, Switching, VLANs, Inter-VLAN Routing, DTP, OSPF, ACL
+- **Administration:** Active Directory, GPO, DNS, DHCP, PowerShell, Bash
 - **Monitoring:** Nagios
 - **Virtualization:** VMware Workstation, Hyper-V, VMware ESXi
 
