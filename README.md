@@ -1,5 +1,3 @@
-# Hi, I'm Salah Eddine
-
 **IT Student | Systems & Network Administration**
 
 I'm a second-year DTS student in Digital Infrastructure, specializing in Systems and Networks at **ISTA NTIC Rabat (OFPPT), Morocco**.
